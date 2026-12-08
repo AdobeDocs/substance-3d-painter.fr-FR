@@ -4,9 +4,9 @@ description: Passez en revue toutes les modifications et mises à jour des versi
 title: Toutes les modifications
 user-guide-description: ''
 user-guide-title: ''
-source-git-commit: 479eb327180dd223bbff362e3f200995565cbcfa
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '40713'
+source-wordcount: '40961'
 ht-degree: 0%
 ---
 
@@ -19,6 +19,35 @@ Cette page contient les notes de mise à jour de toutes les versions précédent
 > Pour afficher les problèmes connus pouvant affecter Painter, consultez la [page de documentation dédiée](known-issues.md).
 
 ## Version 12
+
+### 12.2.1
+
+Date de publication : **12/2026/08**
+
+Résumé : **version mineure**
+
+**Ajouté :**
+
+* &amp;lbrack ; Baker&amp;rbrack ; La visualisation de l&#39;erreur de correspondance de haute valeur utilise la correspondance par nom
+
+**Fixe :**
+
+* &amp;lbrack ; Crash&amp;rbrack ; L&#39;exportation d&#39;un maillage avec des symboles spéciaux dans le nom de la caméra peut entraîner un crash
+* &amp;lbrack ; Crash&amp;rbrack ;&amp;lbrack ; Recherche enregistrée&amp;rbrack ; Développement de la liste des bibliothèques lorsqu&#39;une requête enregistrée est sélectionnée
+* &amp;lbrack ; Crash&amp;rbrack ; Suppression de calques avec certaines piles de calques spécifiques
+* &amp;lbrack ; Baking&amp;rbrack ; Cage des trous géométriques lors de la peinture sur un Îlot UV
+* La Cage de &amp;lbrack ; Baker&amp;rbrack ; disparaît lors du passage du mode de cage de Peinture au mode automatique
+* &amp;lbrack ; Mac&amp;rbrack ;&amp;lbrack ; Baking&amp;rbrack ; Problème de performances dans le viewport en mode baking avec la peinture sur cage
+* La fenêtre contextuelle &amp;lbrack ;Project&amp;rbrack ; Save s&#39;affiche à la fermeture même si le projet n&#39;a pas été modifié
+* &amp;lbrack ; Viewport&amp;rbrack ; Décalage du curseur au bas du viewport du mode de baking
+* Perte du périphérique GPU &amp;lbrack ; Moteur&amp;rbrack ; lors du recalcul de piles de calques spécifiques
+* &amp;lbrack ; Mac&amp;rbrack ;&amp;lbrack ; OpenPBR&amp;rbrack ; Texture des artefacts dans le viewport avec des valeurs d&#39;échelle de rayon de sous-surface spécifiques
+* &amp;lbrack ;Library&amp;rbrack ; Painter peut être bloqué lors de la génération de vignettes de maps d&#39;environnement
+* &amp;lbrack ; Windows&amp;rbrack ;&amp;lbrack ; Nvidia&amp;rbrack ; La génération d’aperçus de pinceau et de matériau peut entraîner un TDR.
+* Le paramètre &amp;lbrack ; Export&amp;rbrack ; &amp;lbrack ; USD&amp;rbrack ; Thin wall est toujours désactivé lors de l&#39;exportation de projets/paramètres OpenPBR
+* &amp;lbrack ; Export&amp;rbrack ; Sbsar exporté à partir d&#39;un projet à l&#39;aide d&#39;une OpenPBR avec des utilisations ASM
+* &amp;lbrack ; Python&amp;rbrack ; Problème d&#39;itération de la liste des canaux après les modifications d&#39;OpenPBR
+* &amp;lbrack ; Python&amp;rbrack ; Certaines fonctions obsolètes déclenchent un avertissement mais ne disent pas qui elles sont
 
 ### 12.2.0
 

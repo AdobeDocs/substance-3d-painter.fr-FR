@@ -1,12 +1,9 @@
 ---
-breadcrumb-title: ""
 description: Passez en revue les problèmes connus pour que Substance 3D Painter reste informé des limitations actuelles et des solutions de contournement dans la dernière version.
 title: Problèmes connus
-user-guide-description: ""
-user-guide-title: ""
-source-git-commit: a03b6eb503f036d0ea991ebffe4996fde2f0ffb9
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '925'
+source-wordcount: '1010'
 ht-degree: 0%
 ---
 
@@ -15,21 +12,30 @@ ht-degree: 0%
 Cette page répertorie tous les problèmes connus actifs présents dans la version 12.2.0 de Substance 3D Painter :
 
 * `[Baking]` AO incorrect sur les cubes simples
+* `[Baking]` L&#39;interprétation du suffixe de correspondance par nom est incorrecte
 * `[Baking]` seams Uv n&#39;apparaissent pas après la réimportation de mes
 * `[Baking]` artefacts de type Grille avec certains paramètres
+* `[Baking]` trous de géométrie de Cage lors de la peinture sur un Îlot UV
+* La Cage `[Baking]` disparaît lors du passage du mode cage de Peinture au mode Automatique
+
+* `[Engine]` Erreur lors de l&#39;utilisation des Matériaux adaptables si le Jeu de textures n&#39;a pas de vignette 1001
+* `[Engine]` Peindre avec l&#39;outil Clone dans des couleurs de décalage de couche normales de manière incorrecte
+* Le masque de géométrie `[Engine]` affiche des artefacts aux bordures de l&#39;UV avec des calques instanciés
+* Périphérique GPU `[Engine]` perdu lors du recalcul de piles de calques spécifiques
+* `[Engine]` problèmes de couleur avec les couches utilisateur utilisées dans les filtres personnalisés à l’aide du point d’ancrage
 
 * `[Substance]` plusieurs fautes d&#39;orthographe dans les ressources
 * `[Substance]` condition d&#39;espace vide pour la visibilité
 * Le chargement des paramètres prédéfinis `[Substance]` pour certains matériaux prend trop de temps
 * `[Substance]` ne peut pas importer une ressource avec des utilisations mixtes
 
-* `[Engine]` Erreur lors de l&#39;utilisation des Matériaux adaptables si le Jeu de textures n&#39;a pas de vignette 1001
-* `[Engine]` Peindre avec l&#39;outil Clone dans des couleurs de décalage de couche normales de manière incorrecte
-* Le masque de géométrie `[Engine]` affiche des artefacts aux bordures de l&#39;UV avec des calques instanciés
-
 * `[Color Management]` liaisons incompatibles avec le générateur non utilisé dans le masque
 * La sortie du filtre `[Color Management]` n&#39;est pas correctement prise en compte
 * `[Color Management]` les conversions de l’espace colorimétrique HDR avec ACE sous Linux produisent des couleurs condensées
+
+* `[Mac]` `[OpenPBR]` artefacts de Texture dans le viewport avec des valeurs d&#39;échelle de rayon de sous-surface spécifiques
+* `[Mac]` `[Baking]` Problème de performances lors du viewport en mode baking avec la peinture à la cage
+* Le biais de Mipmap `[Mac]` du filtrage de Texture dans les paramètres d&#39;affichage n&#39;a aucun effet
 
 * Les ressources `[Shelf]` sont utilisées de manière incorrecte si elles sont placées dans un dossier portant un nom spécifique
 * `[Shelf]` `[Substance]` Données utilisateur non prises en compte pour la génération des vignettes d&#39;étagère
@@ -40,6 +46,9 @@ Cette page répertorie tous les problèmes connus actifs présents dans la versi
 * Faute de frappe `[Scripting]` `[Javascript]` « Désactivé » lors de la spécification du paramètre dithering dans les fonctions d&#39;exportation
 * `[Scripting]` `[Python]` diverses fautes de frappe dans le module substance_painter.project
 
+* `[Export]` exportations GLTF de taille incorrecte
+* `[Export]` Sbsar exporté à partir d&#39;un projet à l&#39;aide de l&#39;OpenPBR avec des utilisations ASM
+
 * L&#39;Height `[Path]` fusionnant de nombreux tracés peut provoquer des artefacts
 * Problème de visibilité de la sélection carrée bleue `[Path]`
 
@@ -49,8 +58,8 @@ Cette page répertorie tous les problèmes connus actifs présents dans la versi
 * Décalage du curseur `[Viewport]` en bas du viewport du mode baking
 * `[Viewport]` Le glissement de la sélection de remplissage polygone d&#39;une fenêtre à une autre peut entraîner des décalages de viewport
 
-* `[Cage Painting]` trous de géométrie de Cage lors de la peinture sur un Îlot UV
-* Problème de performances `[Cage Painting]` dans le viewport du mode baking sur Mac
+* `[Python]` Certaines fonctions obsolètes génèrent un avertissement mais ne disent pas qui elles sont
+* `[Python]` `[Documentation]` noms de canaux incorrects répertoriés dans la classe OpenPBR 11
 
 * `[gltf]` Impossible d&#39;ouvrir les fichiers exportés via Babylon Exporteur
 * `[Displacement]` Problème lors de la peinture
@@ -72,7 +81,6 @@ Cette page répertorie tous les problèmes connus actifs présents dans la versi
 * Les mappages de position `[UV Tile sequence]` ne sont pas importés correctement
 * Le masque de combinaison d&#39;Heights `[UVTiles]` n&#39;est pas actualisé avec le masque de Tuile UV
 * `[Import]` Impossible d&#39;importer un fichier obj avec des valeurs « nan »
-* `[Export]` exportations GLTF de taille incorrecte
 * Le nom `[Texture Set]` peut être vide
 * `[Layer stack]` Copier dans le masque basculer vers le mode de matériau
 * Faute de frappe `[UI]` dans les paramètres du créateur de pinceaux
@@ -94,11 +102,10 @@ Cette page répertorie tous les problèmes connus actifs présents dans la versi
 * Problèmes d’échelle `[FBX]`
 * `[Texture set list]` Tuiles UV peuvent être sélectionnées en même temps qu&#39;un jeu de textures
 * `[Paint Properties]` Le clic droit dans la fenêtre Propriétés de la peinture n&#39;ouvre pas le menu contextuel des paramètres prédéfinis
-* `[MACOS]` `[Subsurface Scattering]` bruit de mémoire avec certaines valeurs d&#39;échelle de rayon SS
-* Le biais de Mipmap `[Mac]` du filtrage de Texture dans les paramètres d&#39;affichage n&#39;a aucun effet
 * La fenêtre contextuelle Enregistrer `[Project]` apparaît à la fermeture même lorsque le projet n’a pas été modifié
 * `[Library]` Painter peut être bloqué lors de la génération de vignettes de maps d&#39;environnement
 * `[Windows]` `[Nvidia]` La génération d&#39;aperçus de pinceau et de matériau peut entraîner une TDR.
+* `[Mesh import]` bitangents incorrects ne sont pas identifiés
 * Les ressources non carrées sont étirées lorsqu’elles sont utilisées dans les emplacements de la couche de pinceau
 * Échec du décodage de la substance
 * Les UV non parfaitement superposés peuvent créer des artefacts
@@ -117,7 +124,7 @@ Cette page répertorie tous les problèmes connus actifs présents dans la versi
 * Les modifications des paramètres de pinceau de la barre d’outils contextuelle n’apparaissent pas dans l’historique
 * Impossible de renommer ou de supprimer les paramètres prédéfinis d’exportation si vous les avez déjà supprimés et recréés lors de cette session
 * Dans certains cas, le mappage des canaux ne fonctionne pas pour l’aperçu de l’outil projection
-* L’erreur de correspondance de maillage n’ignore pas les autres polys élevés lorsque les options Correspondance par nom et Jeu de textures sélectionné uniquement sont activées
+* L’augmentation de la résolution de jeu de textures de 2k à 4k sur les projets lourds entraîne la perte des informations sur les canaux
 
 ## Stabilité
 
@@ -128,4 +135,5 @@ Cette page répertorie tous les problèmes connus actifs présents dans la versi
 * `[Crash]` La création de textes très longs dans le crash de la boîte à ruban
 * `[Crash]` Retour au mode peinture après la perte de l&#39;appareil lors du baking
 * `[Crash]` Quitter Painter après avoir annulé l&#39;exportation des mappages
-* `[Crash]` Exportation du maillage avec des symboles spéciaux dans le nom de la caméra
+* `[Crash]` L&#39;exportation d&#39;un maillage avec des symboles spéciaux dans le nom de la caméra peut entraîner un crash
+* `[Crash]` Réimporter le maillage après avoir copié le contenu
