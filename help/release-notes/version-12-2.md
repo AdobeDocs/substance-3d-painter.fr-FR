@@ -2,9 +2,9 @@
 title: Version 12.2
 description: Notes de mise à jour de la version 12.2
 helpx_description: "Substance 3D Painter"
-source-git-commit: 4fa8be7a1541a441d2476bc10ddddbed39c82366
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '2068'
+source-wordcount: '2316'
 ht-degree: 0%
 ---
 
@@ -94,7 +94,7 @@ L&#39;outil **Remplissage polygonal** a été remanié avec une nouvelle interfa
 
 >[!NOTE]
 >
-> Pour plus d&#39;informations sur l&#39;outil **Remplissage polygonal**, consultez la [page de documentation dédiée](https://experienceleague.adobe.com/fr/docs/substance-3d-painter/using/painting/paint-tools/polygon-fill).
+> Pour plus d&#39;informations sur l&#39;outil **Remplissage polygonal**, consultez la [page de documentation dédiée](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/painting/paint-tools/polygon-fill).
 
 ### Nouvelle peinture à la cage en mode Baking
 
@@ -158,7 +158,7 @@ Le nouveau **mode de peinture à la cage** est un décalage de cage par pixel qu
 
 >[!NOTE]
 >
-> Pour plus d&#39;informations sur le baking, consultez la [page de documentation dédiée](https://experienceleague.adobe.com/fr/docs/substance-3d-painter/using/baking/baking).
+> Pour plus d&#39;informations sur le baking, consultez la [page de documentation dédiée](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/baking/baking).
 
 ### Mise en surbrillance du nouveau Jeu de textures dans le viewport
 
@@ -228,9 +228,38 @@ Des fonctionnalités et améliorations supplémentaires ont été ajoutées dans
 
   Une nouvelle entrée de mappage de moteur `mesh_uv_neighbor` est disponible pour les matériaux de Substance de données et les filtres. Il fonctionne comme une texture d&#39;UV advection pour trouver l&#39;autre face d&#39;un seam d&#39;Îlot UV. Ses couches rouge et verte stockent l’UV utilisée pour atteindre le pixel voisin à travers un UV.
 
-  Pour plus d&#39;informations sur ces textures de moteur, consultez la [page de documentation dédiée](https://experienceleague.adobe.com/fr/docs/substance-3d-painter/using/content/creating-custom-effects/mesh-based-input).
+  Pour plus d&#39;informations sur ces textures de moteur, consultez la [page de documentation dédiée](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/content/creating-custom-effects/mesh-based-input).
 
 ## Notes de mise à jour
+
+### 12.2.1
+
+Date de publication : **12/2026/08**
+
+Résumé : **version mineure**
+
+**Ajouté :**
+
+* &amp;lbrack ; Baker&amp;rbrack ; La visualisation de l&#39;erreur de correspondance de haute valeur utilise la correspondance par nom
+
+**Fixe :**
+
+* &amp;lbrack ; Crash&amp;rbrack ; L&#39;exportation d&#39;un maillage avec des symboles spéciaux dans le nom de la caméra peut entraîner un crash
+* &amp;lbrack ; Crash&amp;rbrack ;&amp;lbrack ; Recherche enregistrée&amp;rbrack ; Développement de la liste des bibliothèques lorsqu&#39;une requête enregistrée est sélectionnée
+* &amp;lbrack ; Crash&amp;rbrack ; Suppression de calques avec certaines piles de calques spécifiques
+* &amp;lbrack ; Baking&amp;rbrack ; Cage des trous géométriques lors de la peinture sur un Îlot UV
+* La Cage de &amp;lbrack ; Baker&amp;rbrack ; disparaît lors du passage du mode de cage de Peinture au mode automatique
+* &amp;lbrack ; Mac&amp;rbrack ;&amp;lbrack ; Baking&amp;rbrack ; Problème de performances dans le viewport en mode baking avec la peinture sur cage
+* La fenêtre contextuelle &amp;lbrack ;Project&amp;rbrack ; Save s&#39;affiche à la fermeture même si le projet n&#39;a pas été modifié
+* &amp;lbrack ; Viewport&amp;rbrack ; Décalage du curseur au bas du viewport du mode de baking
+* Perte du périphérique GPU &amp;lbrack ; Moteur&amp;rbrack ; lors du recalcul de piles de calques spécifiques
+* &amp;lbrack ; Mac&amp;rbrack ;&amp;lbrack ; OpenPBR&amp;rbrack ; Texture des artefacts dans le viewport avec des valeurs d&#39;échelle de rayon de sous-surface spécifiques
+* &amp;lbrack ;Library&amp;rbrack ; Painter peut être bloqué lors de la génération de vignettes de maps d&#39;environnement
+* &amp;lbrack ; Windows&amp;rbrack ;&amp;lbrack ; Nvidia&amp;rbrack ; La génération d’aperçus de pinceau et de matériau peut entraîner un TDR.
+* Le paramètre &amp;lbrack ; Export&amp;rbrack ; &amp;lbrack ; USD&amp;rbrack ; Thin wall est toujours désactivé lors de l&#39;exportation de projets/paramètres OpenPBR
+* &amp;lbrack ; Export&amp;rbrack ; Sbsar exporté à partir d&#39;un projet à l&#39;aide d&#39;une OpenPBR avec des utilisations ASM
+* &amp;lbrack ; Python&amp;rbrack ; Problème d&#39;itération de la liste des canaux après les modifications d&#39;OpenPBR
+* &amp;lbrack ; Python&amp;rbrack ; Certaines fonctions obsolètes déclenchent un avertissement mais ne disent pas qui elles sont
 
 ### 12.2.0
 
