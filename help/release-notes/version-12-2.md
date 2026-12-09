@@ -2,9 +2,9 @@
 title: Version 12.2
 description: Notes de mise à jour de la version 12.2
 helpx_description: "Substance 3D Painter"
-source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
+source-git-commit: e99584a9408ca079027ca196c7be434d3e73fc76
 workflow-type: tm+mt
-source-wordcount: '2316'
+source-wordcount: '2330'
 ht-degree: 0%
 ---
 
@@ -112,9 +112,7 @@ Le nouveau **mode de peinture à la cage** est un décalage de cage par pixel qu
 
   Un paramètre de **Force** dans la barre d&#39;outils supérieure définit la valeur de décalage appliquée par le contour. Les commandes habituelles de **taille**, de **flux**, d&#39;**opacité du trait** et d&#39;**Espacement** sont également disponibles, ainsi qu&#39;un bouton **Inverser la valeur**. Symétrie également prise en charge.
 
-  ![](../assets/v12-2/v12_cage_toolbar.png)
-
-  ![](../assets/v12-2/v12_cage_painting_demo.gif)
+  ![](../assets/v12-2/v12_cage_toolbar.png)![](../assets/v12-2/v12_cage_painting_demo.gif)
 
 * **Utiliser le remplissage polygonal pour sélectionner et remplir des parties entières du maillage**
 
@@ -241,6 +239,7 @@ Résumé : **version mineure**
 **Ajouté :**
 
 * &amp;lbrack ; Baker&amp;rbrack ; La visualisation de l&#39;erreur de correspondance de haute valeur utilise la correspondance par nom
+* &amp;lbrack ; Performance&amp;rbrack ; Défragmente la mémoire GPU lorsque Painter est inactif ou flou
 
 **Fixe :**
 
